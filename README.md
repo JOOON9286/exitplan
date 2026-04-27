@@ -7,13 +7,13 @@
 - 해커톤: 3차 해커톤 - 실무 풀스택 웹 서비스 구축 및 클라우드 배포 챌린지
 - 수행 주제: 금융 데이터를 활용한 개인 생존 자금 관리 대시보드
 - 프로젝트명: EXIT PLAN
-- 참가자 이름: `홍길동` ← 제출 전 본인 이름으로 수정
-- 배포 URL: `https://your-domain.example` ← 제출 전 실제 Cloudflare 도메인으로 수정
-- GitHub 저장소: `https://github.com/your-account/exit-plan` ← 제출 전 실제 저장소 URL로 수정
+- 참가자 이름: 김준
+- 배포 URL: 
+- GitHub 저장소: https://github.com/number9286/exit-plan
 
 ### 서비스 소개
 
-EXIT PLAN은 사용자의 자산(`asset`)과 지출(`expense`) 데이터를 등록하고, 이를 바탕으로 총 자산, 총 지출, 순자산, 예상 생존 기간을 계산해 보여주는 금융 서비스입니다. 회원가입과 로그인 이후 사용자별 데이터만 조회할 수 있도록 JWT 쿠키 인증을 적용했고, MariaDB와 연동하여 CRUD가 가능한 구조로 구현했습니다.
+EXIT PLAN은 사용자의 자산(asset)과 지출(expense) 데이터를 등록하고, 이를 바탕으로 총 자산, 총 지출, 순자산, 예상 생존 기간을 계산해 보여주는 금융 서비스입니다. 회원가입과 로그인 이후 사용자별 데이터만 조회할 수 있도록 JWT 쿠키 인증을 적용했고, MariaDB와 연동하여 CRUD가 가능한 구조로 구현했습니다.
 
 ### 핵심 기능
 
@@ -31,7 +31,7 @@ EXIT PLAN은 사용자의 자산(`asset`)과 지출(`expense`) 데이터를 등�
 - Backend: Next.js Route Handlers
 - Database: MariaDB, `mysql2`
 - Auth: JWT, HTTP Only Cookie
-- Infra/Ops: GCP VM, Cloudflare, SSL 배포 예정 또는 적용
+- Infra/Ops: GCP VM, Cloudflare, SSL 배포 예정 
 - Version Control: Git, GitHub
 
 ## 3. 해커톤 운영 내용 반영
